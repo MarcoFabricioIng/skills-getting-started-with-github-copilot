@@ -74,6 +74,30 @@ activities = {
         "schedule": "Tuesdays, 3:00 PM - 4:30 PM",
         "max_participants": 25,
         "participants": ["mia@mergington.edu", "logan@mergington.edu"]
+    },
+    "Music Band": {
+        "description": "Learn instruments and perform in concerts",
+        "schedule": "Mondays and Wednesdays, 4:00 PM - 5:30 PM",
+        "max_participants": 24,
+        "participants": ["noah@mergington.edu", "ava@mergington.edu"]
+    },
+    "Robotics Club": {
+        "description": "Design and build robots for competitions",
+        "schedule": "Fridays, 3:00 PM - 5:00 PM",
+        "max_participants": 14,
+        "participants": ["lucas@mergington.edu", "amelia@mergington.edu", "henry@mergington.edu"]
+    },
+    "Photography Club": {
+        "description": "Learn photography techniques and digital editing",
+        "schedule": "Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": ["charlotte@mergington.edu"]
+    },
+    "Tennis Club": {
+        "description": "Train in tennis and participate in matches",
+        "schedule": "Tuesdays and Saturdays, 3:00 PM - 4:30 PM",
+        "max_participants": 12,
+        "participants": ["benjamin@mergington.edu", "grace@mergington.edu"]
     }
 }
 
